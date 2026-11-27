@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://semantic-seo.github.io/sanitizing-wtthyr-home-companies-uae-2/sitemap.xml
